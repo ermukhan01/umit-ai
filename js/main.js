@@ -5,6 +5,12 @@
 
 'use strict';
 
+// ===================== AUTO YEAR UPDATE =====================
+const copyrightYear = document.getElementById('copyright-year');
+if (copyrightYear) {
+  copyrightYear.textContent = new Date().getFullYear();
+}
+
 // ===================== NAVBAR SCROLL =====================
 const navbar = document.getElementById('navbar');
 window.addEventListener('scroll', () => {
